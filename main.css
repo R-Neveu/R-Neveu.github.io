@@ -1,298 +1,196 @@
-* {
-    -webkit-box-sizing: border-box;
-    -moz-box-sizing: border-box;
-    box-sizing: border-box;
-    --primary-color: #56BCBE;
-    /* --primary-color-light: #cffbf8; */
-    --primary-color-dark: #3b9899;
-    --secondary-color: #98b4b2;
-    --secondary-color-darker: #506d6b;
-    --light-bg: #dadada; 
+/* ------------------------------------------------------------------
+   Romaric Neveu — personal page
+   ------------------------------------------------------------------ */
+
+:root {
+  --accent: #2a8c8e;
+  --accent-dark: #1d6668;
+  --accent-soft: #e6f3f3;
+  --text: #22272b;
+  --muted: #5f6b73;
+  --border: #e3e7ea;
+  --bg: #ffffff;
+  --bg-alt: #f7f9fa;
+  --maxw: 880px;
 }
 
+*, *::before, *::after { box-sizing: border-box; }
 
 html {
-    font-family: 'Source Sans Pro', sans-serif;
-    font-size: larger;
-    font-weight: 300;
-    scroll-padding-top: 70px; /* Allows to offset (without it, when clicking it does not show the title) */
-
+  font-family: 'Source Sans Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 17px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;          /* keeps titles visible under the sticky menu */
 }
-body, html {
-    height: 100%;
-    margin: 0;
-    display: flex;
-    align-items: flex-start; 
-    justify-content: center;  
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  font-weight: 400;
 }
 
 #content {
-    /* text-align: center; */
-    max-width: 90%;  
-    box-sizing: border-box;
-    /* font-size: 2vw;    */
-    font-size: clamp(0.8rem, 2.5vw, 1.2rem);
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 1.25rem 4rem;
 }
+
+/* ---------- Navigation ---------- */
+#tuckedMenu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin: 0 -1.25rem 2rem;
+  padding: 0.85rem 1.25rem;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border);
+}
+
+#tuckedMenu .pure-menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#tuckedMenu .pure-menu-link {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+#tuckedMenu .pure-menu-link:hover { color: var(--accent); }
+
+/* ---------- Headings ---------- */
+h1, h2 { line-height: 1.25; }
 
 h1 {
-    font-size: clamp(1.8rem, 5vw, 2.8rem); 
-  }
-  
-  h2 {
-    font-size: clamp(1.5rem, 4vw, 2rem);
-  }
-  
-
-.is_center{
-    text-align: center;
-
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  font-weight: 600;
+  margin: 3rem 0 0.4rem;
 }
 
-
-/* h1, h2, h3{
-    text-align: center;
-} */
-
-h2{
-    color: var(--primary-color-dark);
+#content > h1:first-of-type {
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  margin-top: 1rem;
 }
 
+h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+  margin: 2rem 0 0.8rem;
+}
+
+.divider {
+  width: 3.5rem;
+  height: 3px;
+  margin-bottom: 1.5rem;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+/* ---------- Links ---------- */
 a {
-    text-decoration: none;
-    color: var(--primary-color);
+  color: var(--accent-dark);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
 }
 
 a:hover {
-    color: var(--primary-color);
+  color: var(--accent);
+  border-bottom-color: currentColor;
 }
 
-
-
-
-
-.profile-pic {
-    border-radius: 10%;
-    max-width: 80%;  
-    height: auto;    
-    display: block;  
-    margin: 0 auto;  
+/* ---------- About ---------- */
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
 }
 
-  
+.about-text { flex: 1; }
+.about-text p { margin: 0 0 0.9rem; }
 
 
 
-.icons {
-    list-style-type: none;
-    font-size: xx-large;
-    padding: 0;
-    display: flex;
-    justify-content: space-between;
-    width: 80%;
-    max-width: 320px;
-    margin: 1em auto;
-}
-
-.icons li {
-    display: inline;
-    width: 42px;
-}
-
-.icons a {
-    color: black;
-}
-
-.icons a:hover {
-    color: var(--primary-color);
-}
-
-
-/* Style for publication list */
+/* ---------- Publications, talks ---------- */
 .publication-list {
-    /* list-style-type: none;   
-    list-style-type: disc; */
-    list-style-type: circle;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .publication-item {
-    margin-bottom: 15px;      /* Space between items */
+  margin: 0 0 1rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--bg-alt);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
 }
 
-/* Title in bold */
 .title {
-    font-weight: bold;
-    display: block; 
+  display: block;
+  font-weight: 600;
 }
 
-/* Authors in normal font */
 .authors {
-    font-weight: normal;
-    display: block;  
-    margin-top: 5px;  
+  display: block;
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 0.15rem;
 }
 
-/* Journal name in italics */
 .journal-name {
-    font-style: italic;
-    display: block;  
-    margin-top: 5px;  
+  display: inline-block;
+  margin-top: 0.45rem;
+  padding: 0.05rem 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border-radius: 6px;
 }
 
-
-.links-paper{
-    /* text-align: center; */
-    display: block;
-    margin-top: 5px;  
+.links-paper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
 }
 
-.icon-spacing {
-    margin-left: 10px;
-  }
-
-
-/* About Section */
-.about-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 2rem;
-    margin: 0 auto;
-    flex-wrap: wrap; /* Stacks on small screens */
-  }
-  
-  .about-text {
-    flex: 5;
-    min-width: 200px;
-  }
-  
-  .about-image {
-    flex: 1;
-    text-align: center;
-  }
-
-
-  @media (min-width: 1500px) {
-    .profile-pic {
-      max-width: 60%;
-  }
-  }
-
-/*   smaller screens */
-
-@media (max-width: 78em) {
-
-    .about-text {
-        flex: 4;
-      }
-
-    }
-
-@media (max-width: 60em) {
-    .profile-pic {
-        max-width: 100%;
-    }
-    .about-text {
-        flex: 3;
-        /* min-width: 100%; */
-      }
-
-    }
-@media (max-width: 48em) {
-
-    .about-text {
-        flex: 2;
-      }
-
-      
-
-    /* .display-container{
-        display: block;
-    }
-    .about-text {
-        min-width: 100%;
-      }
-    .about-image {
-    max-width: 150px;
-    } */
-      
-  }
-
-  /*Pic only on one */
-  @media (max-width: 500px) {
-    .about-container {
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto;
-      padding: 0;
-    }
-  
-    .about-text {
-      width: 100%;
-      min-width: unset;
-    }
-  
-    .about-image {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 0; /* collapse */
-        overflow: visible; /* allow scaled image to spill out */
-      }
-  
-      .profile-pic {
-        max-width: 55%;      
-        height: auto;        
-        margin: 0 auto;      
-      }
-  }
-  
-
-
-  /* @media (max-width: 800px) {
-    .profile-pic {
-        max-width: 100%;
-    }
-    .about-text {
-        flex: 2;
-      }
-      
-  } */
-
-      
-  #content h1 {
-    margin-bottom: 1rem; /* smaller gap below h1 */
-  }
-
-  .divider {
-    height: 4px !important;
-    display: block !important;
-    width: 100%;
-    margin: 0rem -2rem;
-    background: linear-gradient(
-      to right,
-      var(--primary-color, #6bff8b),
-      transparent
-    );
-
-  }
-
-
-  /* Make the menu horizontal */
-#tuckedMenu .pure-menu-list {
-  display: flex;         /* horizontal layout */
-  gap: 20px;             /* space between items */
-  margin: 0;
-  padding: 0;
-  list-style: none;      /* remove bullets */
+.links-paper a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
 }
 
-/* Optional: make links look nice */
-#tuckedMenu .pure-menu-link {
-  text-decoration: none;
-  color: black;
-  font-weight: bold;
-  text-decoration: underline;
-  text-decoration-color: var(--primary-color);
-  text-decoration-thickness: 2px;
+.links-paper a:hover {
+  color: var(--accent-dark);
+  border-color: var(--accent);
+}
+
+/* ---------- Plain lists (jury, teaching, reviews) ---------- */
+#content > ul:not(.publication-list) { padding-left: 1.2rem; }
+#content li::marker { color: var(--accent); }
+#content ul ul { margin: 0.2rem 0 0.6rem; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  html { font-size: 16px; }
 }

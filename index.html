@@ -4,7 +4,7 @@
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Romaric Neveu</title>
 
@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet" />
 
     <!-- FontAwesome  -->
     <link
@@ -23,18 +23,16 @@
       crossorigin="anonymous"
     />
 
-
   </head>
 
   <body>
 
-
-
     <section id="content">
       <div id="tuckedMenu">
         <ul class="pure-menu-list">
-          <li class="pure-menu-item"><a href="index" class="pure-menu-link">Home</a></li>
+          <li class="pure-menu-item"><a href="index.html" class="pure-menu-link">Home</a></li>
           <li class="pure-menu-item"><a href="#Publications" class="pure-menu-link">Publications</a></li>
+          <li class="pure-menu-item"><a href="#Thesis" class="pure-menu-link">Thesis</a></li>
           <li class="pure-menu-item"><a href="#Activities" class="pure-menu-link">Activities</a></li>
           <li class="pure-menu-item"><a href="#Contact" class="pure-menu-link">Contact</a></li>
         </ul>
@@ -42,80 +40,239 @@
 
       <h1>Romaric Neveu</h1>
       <div class="divider"></div>
-    <div class="about-container">
-      <div class="about-text">
-        <p>
-          I am a PhD student in <a href="https://www.xlim.fr/"> Xlim </a> in <a href="https://www.unilim.fr/?lang=en"> Limoges </a> since November 2023, under the supervision of <a href="https://www.unilim.fr/pages_perso/philippe.gaborit/">Philippe Gaborit</a> and <a href="https://mhaiech1.pages.math.cnrs.fr/webpage/index.html"> Mercedes Haiech </a>. 
+      <div class="about-container">
+        <div class="about-text">
           <p>
-          
-       </p>      </div>
-      <div class="about-image">
-        <img src="photo.jpeg" alt="Romaric Neveu" class="profile-pic" />
+            I am a cryptographer working on post-quantum, code-based cryptography.
+            I defended my PhD on 27 November 2026 at <a href="https://www.xlim.fr/">XLIM</a>, <a href="https://www.unilim.fr/?lang=en">Université de Limoges</a>,
+            under the supervision of <a href="https://www.unilim.fr/pages_perso/philippe.gaborit/">Philippe Gaborit</a> and <a href="https://mhaiech1.pages.math.cnrs.fr/webpage/index.html">Mercedes Haiech</a>.
+          </p>
+          <p>
+            My research focuses on code-based cryptography, MPC-in-the-Head signatures, and algebraic cryptanalysis.
+          </p>
+        </div>
       </div>
-    </div> 
 
 
-    <h1 id="Publications">Publications</h1>
-    <div class="divider"></div>
-    <p>You can find below a list of my publications. You can also find them on  <a href="https://scholar.google.fr/citations?user=fYflSJ8AAAAJ&hl=fr">Google Scholar</a> or <a href="https://dblp.org/pid/352/4183.html">DBLP</a>. </p> 
-    <h2>International Conferences with proceedings</h2>
-    <ul class="publication-list">
-      <li class="publication-item">
-          <span class="title"></span>
-          <span class="authors"></span>
-          <span class="journal-name"></span>
+      <h1 id="Publications">Works</h1>
+      <div class="divider"></div>
+      <p>You can find below a list of my publications. You can also find them on <a href="https://scholar.google.fr/citations?user=fYflSJ8AAAAJ&hl=fr">Google Scholar</a> or <a href="https://dblp.org/pid/352/4183.html">DBLP</a></p>
+
+      <h2>Publications</h2>
+      <ul class="publication-list">
+
+        <li class="publication-item">
+          <span class="title">The Non-Intersecting Codewords Problem and its Application to MPC-in-the-Head Signatures</span>
+          <span class="authors">Pierre Briaud, Philippe Gaborit, Romaric Neveu, Gilles Zémor</span>
+          <span class="journal-name">Accepted to Cryptography and Communications (CBCrypto 2026)</span>
           <span class="links-paper">
-            <a href=""><i class="fas fa-file icon-spacing" ></i></a>
-            <a href=""><i class="fas fa-desktop icon-spacing" ></i></a>
-            <!-- <a href=""><i class="fas fa-play-circle icon-spacing" ></i></a> -->
+            <a href="https://eprint.iacr.org/2026/1573" title="Paper (ePrint)"><i class="fas fa-file-lines"></i> PDF</a>
+            <a href="slides/2026-CBCrypto-NIC.pdf" title="Slides"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2026-CBCrypto-NIC-src.zip" title="Slides LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
           </span>
-      </li>
-      
-  </ul>
-  <h2>Preprints and Notes</h2>
-    <ul class="publication-list">
-      <li class="publication-item">
-        <span class="title"></span>
-        <span class="authors"></span>
-        <span class="journal-name"> <a href="">eprint </a></span>
-    </li>
-    
-  </ul>
+        </li>
 
+        <li class="publication-item">
+          <span class="title">A MinRank-based Encryption Scheme à la Alekhnovich-Regev</span>
+          <span class="authors">Thomas Debris-Alazard, Philippe Gaborit, Romaric Neveu, Olivier Ruatta</span>
+          <span class="journal-name">Eurocrypt 2026</span>
+          <span class="links-paper">
+            <a href="https://eprint.iacr.org/2025/1879" title="Paper (ePrint)"><i class="fas fa-file-lines"></i> PDF</a>
+            <a href="slides/2026-04-JC2-MinRankEnc.pdf" title="Slides"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2026-04-JC2-MinRankEnc-src.zip" title="Slides LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
+          </span>
+        </li>
 
-    <h1 id = "Activities">Activities</h1>
-    <div class="divider"></div>
+        <li class="publication-item">
+          <span class="title">Cryptanalysis of the Subfield Bilinear Collision Problem</span>
+          <span class="authors">Pierre Briaud, Romaric Neveu</span>
+          <span class="journal-name">IACR Communications in Cryptology, 2026 (to appear)</span>
+          <span class="links-paper">
+            <a href="https://eprint.iacr.org/2026/916" title="Paper (ePrint)"><i class="fas fa-file-lines"></i> PDF</a>
+          </span>
+        </li>
 
-    <h2>Selected Presentations</h2>
-    <p id ="ast">I presented all the papers marked with an asterisk (*) in the “International Conferences” section, and have also given the following additional presentations:</p>
-    <ul>
-      <li>         <span class="title"></span>
-        <span class="journal-name"> <a href=""></a> </span>
-      </li>
-    </ul>
-    
-    <h2>Teaching</h2>
-      <p>I taught the following courses at the University of Limoges: </p>
-      <ul>
-        <li> 2024-2025 <ul> <li> </li> <li> </li> <li> </li> <li> </li> </ul> </li>
-        <li> 2023-2024 <ul> <li> </li> <li> </li> <li> </li> <li> </li> </ul>  </li>
+        <li class="publication-item">
+          <span class="title">The Matrix Subcode Equivalence Problem and its Application to Signature with MPC-in-the-Head</span>
+          <span class="authors">Magali Bardet, Charles Brion, Philippe Gaborit, Mercedes Haiech, Romaric Neveu</span>
+          <span class="journal-name">Designs, Codes and Cryptography, vol. 94, 2026</span>
+          <span class="links-paper">
+            <a href="https://doi.org/10.1007/s10623-026-01836-8" title="Paper (DOI)"><i class="fas fa-file-lines"></i> PDF</a>
+          </span>
+        </li>
+
+        <li class="publication-item">
+          <span class="title">A Digital Signature Scheme based on the Vector Space Factorization Problem and the MPC-in-the-Head Paradigm</span>
+          <span class="authors">Philippe Gaborit, Mercedes Haiech, Romaric Neveu</span>
+          <span class="journal-name">Advances in Mathematics of Communications, vol. 19, 2025</span>
+          <span class="links-paper">
+            <a href="https://doi.org/10.3934/amc.2025003" title="Paper (DOI)"><i class="fas fa-file-lines"></i> PDF</a>
+          </span>
+        </li>
+
+        <li class="publication-item">
+          <span class="title">Dual Support Decomposition in the Head: Shorter Signatures from Rank SD and MinRank</span>
+          <span class="authors">Loïc Bidoux, Thibauld Feneuil, Philippe Gaborit, Romaric Neveu, Matthieu Rivain</span>
+          <span class="journal-name">Asiacrypt 2024</span>
+          <span class="links-paper">
+            <a href="https://eprint.iacr.org/2024/541" title="Paper (ePrint)"><i class="fas fa-file-lines"></i> PDF</a>
+          </span>
+        </li>
+
       </ul>
 
 
-    <h1 id="Contact">Contact</h1>
-    <div class="divider"></div>
+      <h2>NIST post-quantum signature submissions</h2>
+      <ul class="publication-list">
+        <li class="publication-item">
+          <span class="title">Mirath</span>
+          <span class="authors">G. Adj, N. Aragon, S. Barbero, M. Bardet, E. Bellini, L. Bidoux, J.-J. Chi-Domínguez, V. Dyseryn, A. Esser, T. Feneuil, P. Gaborit, R. Neveu, M. Rivain, L. Rivera-Zamarripa, C. Sanna, J.-P. Tillich, J. Verbel, F. Zweydinger</span>
+          <span class="journal-name">NIST Additional Signatures, Round 2, 2024</span>
+          <span class="links-paper">
+            <a href="https://pqc-mirath.org/" title="Website"><i class="fas fa-globe"></i> Website</a>
+          </span>
+        </li>
+        <li class="publication-item">
+          <span class="title">RYDE</span>
+          <span class="authors">N. Aragon, M. Bardet, L. Bidoux, J.-J. Chi-Domínguez, V. Dyseryn, T. Feneuil, P. Gaborit, A. Joux, R. Neveu, M. Rivain, J.-P. Tillich, A. Vinçotte</span>
+          <span class="journal-name">NIST Additional Signatures, Round 2, 2025</span>
+          <span class="links-paper">
+            <a href="https://pqc-ryde.org/" title="Website"><i class="fas fa-globe"></i> Website</a>
+          </span>
+        </li>
+        <li class="publication-item">
+          <span class="title">MIRA</span>
+          <span class="authors">N. Aragon, M. Bardet, L. Bidoux, J.-J. Chi-Domínguez, V. Dyseryn, T. Feneuil, P. Gaborit, R. Neveu, M. Rivain, J.-P. Tillich</span>
+          <span class="journal-name">NIST Additional Signatures, Round 1, 2023</span>
+          <span class="links-paper">
+            <a href="https://pqc-mira.org/" title="Website"><i class="fas fa-globe"></i> Website</a>
+          </span>
+        </li>
+      </ul>
 
+
+      <h1 id="Thesis">PhD Thesis</h1>
+      <div class="divider"></div>
+      <ul class="publication-list">
+        <li class="publication-item">
+          <span class="title">MPC-in-the-Head based signatures, algebraic cryptanalysis with its applications, and MinRank-based encryption scheme</span>
+          <span class="journal-name">Université de Limoges, defended on 27 November 2026</span>
+          <span class="links-paper">
+            <a href="thesis/Neveu_PhD_thesis.pdf" title="Manuscript"><i class="fas fa-file-lines"></i> PDF</a>
+            <a href="slides/2026-11-PhD-defense.pdf" title="Defense slides (in French)"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2026-11-PhD-defense-src.zip" title="Slides LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
+          </span>
+        </li>
+      </ul>
+      <p>
+        This thesis studies the design of signature schemes combining rank-metric error-correcting codes with the MPC-in-the-Head paradigm,
+        which greatly reduces signature sizes. It also uses Gröbner bases to analyse new cryptographic problems, such as the matrix subcode
+        equivalence problem and the non-intersecting codewords problem, in order to derive security estimates for them. Finally, it presents
+        the design of an encryption scheme based on MinRank, the problem of decoding matrix codes.
+      </p>
+      <p>Jury:</p>
+      <ul>
+        <li>Olivier Blazy (LIX, École Polytechnique) &ndash; President</li>
+        <li>Fabien Laguillaumie (LIRMM, Université de Montpellier) &ndash; Reviewer</li>
+        <li>Jean-Pierre Tillich (Inria Paris) &ndash; Reviewer</li>
+        <li>Pierre Briaud (CNRS, XLIM) &ndash; Examiner</li>
+        <li>Thomas Debris-Alazard (LIX, École Polytechnique) &ndash; Examiner</li>
+        <li>Philippe Gaborit (XLIM, Université de Limoges) &ndash; Supervisor</li>
+        <li>Mercedes Haiech (XLIM, Université de Limoges) &ndash; Co-supervisor</li>
+      </ul>
+
+
+      <h1 id="Activities">Activities</h1>
+      <div class="divider"></div>
+
+      <h2>Selected Presentations</h2>
+      <ul class="publication-list">
+        <li class="publication-item">
+          <span class="title">PhD defense: MPC-in-the-Head based signatures, algebraic cryptanalysis with its applications, and MinRank-based encryption scheme</span>
+          <span class="journal-name">XLIM, Limoges, 27 November 2026 (in French)</span>
+          <span class="links-paper">
+            <a href="slides/2026-11-PhD-defense.pdf" title="Slides"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2026-11-PhD-defense-src.zip" title="LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
+          </span>
+        </li>
+        <li class="publication-item">
+          <span class="title">The Non-Intersecting Codewords Problem and its Application to MPC-in-the-Head</span>
+          <span class="journal-name">CBCrypto 2026</span>
+          <span class="links-paper">
+            <a href="slides/2026-CBCrypto-NIC.pdf" title="Slides"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2026-CBCrypto-NIC-src.zip" title="LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
+          </span>
+        </li>
+        <li class="publication-item">
+          <span class="title">A MinRank-based Encryption Scheme à la Alekhnovich-Regev</span>
+          <span class="journal-name">Journées Codage et Cryptographie (C2), 2 April 2026</span>
+          <span class="links-paper">
+            <a href="slides/2026-04-JC2-MinRankEnc.pdf" title="Slides"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2026-04-JC2-MinRankEnc-src.zip" title="LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
+          </span>
+        </li>
+        <li class="publication-item">
+          <span class="title">A MinRank-based Encryption Scheme à la Alekhnovich-Regev</span>
+          <span class="journal-name">Pampers seminar, 15 January 2026</span>
+          <span class="links-paper">
+            <a href="slides/2026-01-Pampers-MinRankEnc.pdf" title="Slides"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2026-01-Pampers-MinRankEnc-src.zip" title="LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
+          </span>
+        </li>
+        <li class="publication-item">
+          <span class="title">A MinRank-based Encryption Scheme à la Alekhnovich-Regev</span>
+          <span class="journal-name">Working group (GT) talk, 13 October 2025</span>
+          <span class="links-paper">
+            <a href="slides/2025-10-GT-MinRankEnc.pdf" title="Slides"><i class="fas fa-desktop"></i> Slides</a>
+            <a href="slides/2025-10-GT-MinRankEnc-src.zip" title="LaTeX sources" download><i class="fas fa-file-zipper"></i> LaTeX</a>
+          </span>
+        </li>
+        <!-- TODO: second GT talk (title, date, slides) -->
+      </ul>
+
+      <h2>Teaching</h2>
+      <p>I taught the following courses at the Faculty of Science and Technology, Université de Limoges, during my PhD:</p>
+      <ul>
+        <li> 2025-2026
+          <ul>
+            <li>Security of information and communication technologies (M1)</li>
+            <li>Concurrent programming (L3)</li>
+            <li>Unix system programming (L2)</li>
+            <li>Logic for computer science (L2)</li>
+            <li>Object-oriented programming &ndash; Java (L2)</li>
+            <li>Discrete algebra (L1)</li>
+          </ul>
+        </li>
+        <li> 2024-2025
+          <ul>
+            <li>Logic for computer science (L2)</li>
+            <li>Object-oriented programming &ndash; Java (L2)</li>
+            <li>Data processing with computers &ndash; LibreOffice (L1)</li>
+            <li>Introduction to Web languages (L1)</li>
+            <li>Mathematics for sciences (L1)</li>
+            <li>Mathematics tutoring (L1)</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>Editorial</h2>
+      <p>I have reviewed papers for the following conferences or journals:</p>
+      <ul>
+        <li>Eurocrypt 2027</li>
+        <li>PKC 2027</li>
+        <li>TCC 2026</li>
+        <li>DCC 2026</li>
+        <li>Cryptography and Communications (CBCrypto 2026 special issue)</li>
+        <li>PQCrypto 2026</li>
+      </ul>
+
+      <h1 id="Contact">Contact</h1>
+      <div class="divider"></div>
       <h2>Mail</h2>
-      <p> romaric.neveu@unilim.fr </p>
-      <h2>Address</h2>
-      <p>  Xlim </br>
-        123 Avenue Albert Thomas </br>
-        87000, Limoges, France </p>
-
-
+      <p><a href="mailto:romaric.neveu@gmail.com">romaric.neveu@gmail.com</a></p>
 
     </section>
 
   </body>
- 
+
 </html>
